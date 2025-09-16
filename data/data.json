@@ -1,0 +1,76 @@
+{
+  "requests": [
+    {
+      "product": "course-js",
+      "name": "Ревенко Сергей",
+      "email": "sergei@gmail.com",
+      "phone": "89436512486",
+      "status": "inwork",
+      "dateformat": "21.08.2024",
+      "id": "1"
+    },
+    {
+      "product": "course-vue",
+      "name": "Мартынова Юлия",
+      "email": "julia@yandex.ru",
+      "phone": "89254723084",
+      "status": "inwork",
+      "dateformat": "21.08.2024",
+      "id": "2"
+    },
+    {
+      "id": "3",
+      "dateformat": "21.08.2024",
+      "name": "Котенок Котикович",
+      "phone": "89436512486",
+      "email": "sergei@gmail.com",
+      "product": "course-vue",
+      "status": "new"
+    },
+    {
+      "id": "4",
+      "dateformat": "21.08.2024",
+      "name": "Мартынова Юлия",
+      "phone": "89254723084",
+      "email": "julia@yandex.ru",
+      "product": "course-vue",
+      "status": "new"
+    },
+    {
+      "product": "course-html",
+      "name": "Тюшляева Наталья",
+      "email": "nata@mail.ru",
+      "phone": "89675431458",
+      "status": "complete",
+      "dateformat": "21.08.2024",
+      "id": "5"
+    },
+    {
+      "id": "6",
+      "dateformat": "21.08.2024",
+      "name": "Тюшляева Наталья",
+      "phone": "89675431458",
+      "email": "nata@mail.ru",
+      "product": "course-html",
+      "status": "new"
+    },
+    {
+      "id": "7",
+      "dateformat": "21.08.2024",
+      "name": "Тамарин Алексей",
+      "phone": "89421367463",
+      "email": "tamarin87@gmail.com",
+      "product": "course-wordpress",
+      "status": "new"
+    },
+    {
+      "id": "8",
+      "dateformat": "21.08.2024",
+      "name": "Аглиуллина Диана",
+      "phone": "87289632154",
+      "email": "diana@mail.ru",
+      "product": "course-php",
+      "status": "new"
+    }
+  ]
+}
